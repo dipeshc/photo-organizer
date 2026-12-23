@@ -11,7 +11,7 @@ setuptools.setup(
         "macholib==1.14",
         "numpy==1.22.0",
         "Pillow==10.3.0",
-        "PyInstaller==3.6",
+        "PyInstaller==6.0.0",
         "PyWavelets==1.1.1",
         "scipy==1.10.0",
         "six==1.15.0"
